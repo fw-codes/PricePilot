@@ -97,5 +97,5 @@ The scraper will create an Excel file containing:
 Example Output:
 
 ```text
-products.xlsx
+products_prices.xlsx
 ```
