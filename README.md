@@ -3,7 +3,7 @@
 PricePilot is a Python-based web automation tool that scrapes product details from e-commerce websites (currently Amazon) and organizes them into a structured Excel file for easy comparison.
 
 It automates repetitive manual tasks like searching products, scrolling listings, extracting data, and filtering out sponsored ads.
-
+<img width="1919" height="1142" alt="ezgif com-animated-gif-maker (1)" src="https://github.com/user-attachments/assets/ed141c36-4cd5-450a-9ddb-01ceb21ee34d" />
 ---
 
 ## 📌 Features
