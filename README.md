@@ -46,16 +46,56 @@ It automates repetitive manual tasks like searching products, scrolling listings
 
 ## ▶️ How to Run
 
-### 1. Install dependencies
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/fw-codes/PricePilot.git
+cd PricePilot
+```
+
+### 2. Install dependencies
+
 ```bash
 pip install -r requirements.txt
+```
 
-## ⚠️ Important Note
+### 3. Configure ChromeDriver
 
-If you are using a local ChromeDriver setup, make sure:
+- Download ChromeDriver matching your Chrome version.
+- Place it inside the project folder.
+- Update the ChromeDriver path in the code if required.
 
-- Download ChromeDriver matching your Chrome version
-- Place it inside the project folder or update the path in code:
+Example:
 
 ```python
-Service("chromedriver-win64/chromedriver.exe")
+service = Service("chromedriver.exe")
+```
+
+### 4. Run the program
+
+```bash
+python main.py
+```
+
+### 5. Enter a product name
+
+Example:
+
+```text
+Enter product name: Asus Laptops i5 13th gen
+```
+
+### 6. View the output
+
+The scraper will create an Excel file containing:
+
+- Product Name
+- Price
+- Rating
+- Product Link
+
+Example Output:
+
+```text
+products.xlsx
+```
