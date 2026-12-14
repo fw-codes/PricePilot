@@ -1,101 +1,125 @@
-# PricePilot: E-commerce Product Scraper using Selenium
+<div align="center">
 
-PricePilot is a Python-based web automation tool that scrapes product details from e-commerce websites (currently Amazon) and organizes them into a structured Excel file for easy comparison.
+<img src="https://capsule-render.vercel.app/api?type=wave&color=0:0f172a,50:2563eb,100:06b6d4&height=190&section=header&text=PricePilot&fontSize=52&fontColor=ffffff&fontAlignY=40&desc=Automate%20the%20hunt.%20Compare%20with%20clarity.&descAlignY=65&descSize=15" width="100%" />
 
-It automates repetitive manual tasks like searching products, scrolling listings, extracting data, and filtering out sponsored ads.
+### 🛒 Product research, minus the repetitive browsing.
 
-<img width="1919" height="1142" alt="ezgif com-animated-gif-maker (1)" src="https://github.com/user-attachments/assets/ed141c36-4cd5-450a-9ddb-01ceb21ee34d" />
----
+PricePilot is a Python web-automation project that searches Amazon product listings, extracts useful product details, filters sponsored results, and exports the collected data into a formatted Excel workbook.
 
-## 📌 Features
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white" />
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
 
-- 🔍 Automated product search on Amazon
-- 🤖 Browser automation using Selenium
-- 📄 Extracts product details:
-  - Product Name
-  - Price
-  - Rating
-  - Product Link
-- 🚫 Skips sponsored advertisements
-- 📊 Exports clean data into Excel file
-- 🔗 Clickable product links in Excel
-- 📐 Auto-formatted Excel output
+[🚀 View source](https://github.com/fw-codes/PricePilot) · [🐛 Issues](https://github.com/fw-codes/PricePilot/issues)
+
+</div>
 
 ---
 
-## 🛠️ Tech Stack
+## 👀 Preview
 
-- Python
-- Selenium
-- Pandas
-- OpenPyXL
+<p align="center">
+<img src="https://github.com/user-attachments/assets/ed141c36-4cd5-450a-9ddb-01ceb21ee34d" alt="PricePilot animated project preview" width="100%" />
+</p>
 
----
+## ✨ Features
 
-## ⚙️ How It Works
+- 🔎 Search Amazon listings for a product entered by the user.
+- 🤖 Automate browser navigation and listing extraction with Selenium.
+- 🧾 Collect product names, prices, ratings, and product links.
+- 🚫 Filter out sponsored listings.
+- 📊 Export results to an Excel workbook.
+- 🔗 Keep product links clickable in the spreadsheet.
+- 🎨 Apply spreadsheet formatting for easier scanning.
 
-1. Opens Chrome browser automatically
-2. Navigates to Amazon
-3. Searches for user-defined product
-4. Scrolls and loads product listings
-5. Extracts product information
-6. Filters out ads
-7. Saves data into Excel file
+## 🔄 How it works
 
----
+1. Launches Chrome through Selenium.
+2. Opens Amazon and searches for the requested product.
+3. Scrolls through listings to load product results.
+4. Extracts product information and filters sponsored entries.
+5. Writes the collected data into an Excel file.
 
-## ▶️ How to Run
+## 🧰 Tech stack
+
+| Tool | Role |
+| --- | --- |
+| Python | Core scripting and automation |
+| Selenium | Browser control and page interaction |
+| Pandas | Data handling |
+| OpenPyXL | Excel workbook creation and formatting |
+
+## ⚙️ Getting started
+
+### Prerequisites
+- Python installed on your system
+- Google Chrome installed
+- ChromeDriver compatible with your installed Chrome version
 
 ### 1. Clone the repository
 
-```bash
+~~~bash
 git clone https://github.com/fw-codes/PricePilot.git
 cd PricePilot
-```
+~~~
 
 ### 2. Install dependencies
 
-```bash
+~~~bash
 pip install -r requirements.txt
-```
+~~~
 
 ### 3. Configure ChromeDriver
 
-- Download ChromeDriver matching your Chrome version.
-- Place it inside the project folder.
-- Update the ChromeDriver path in the code if required.
+Place the compatible ChromeDriver where the project expects it. If needed, update the driver path in the source code. For example:
 
-Example:
-
-```python
+~~~python
 service = Service("chromedriver.exe")
-```
+~~~
 
-### 4. Run the program
+### 4. Run PricePilot
 
-```bash
+~~~bash
 python main.py
-```
+~~~
 
-### 5. Enter a product name
+### 5. Search for a product
 
-Example:
+Enter a product name when prompted, for example:
 
-```text
+~~~text
 Enter product name: Asus Laptops i5 13th gen
-```
+~~~
 
-### 6. View the output
+The script generates `products_prices.xlsx` with the extracted product details and clickable product links.
 
-The scraper will create an Excel file containing:
+## 📁 Output
 
-- Product Name
-- Price
-- Rating
-- Product Link
+| Column | Description |
+| --- | --- |
+| Product Name | Listing title |
+| Price | Displayed product price |
+| Rating | Displayed product rating, when available |
+| Product Link | Link to the product listing |
 
-Example Output:
+## ⚠️ Notes
 
-```text
-products_prices.xlsx
-```
+- This project currently targets Amazon; it is not yet a multi-store price tracker.
+- Website layouts and automation behavior can change, so selectors may need maintenance.
+- Use responsibly and respect the target website’s terms and access rules.
+
+## 🌱 Future ideas
+
+- Support additional e-commerce websites.
+- Track prices over time.
+- Compare products across stores.
+- Add configurable filters and export options.
+
+## 👩‍💻 Author
+
+**Faariah Waseem** · [GitHub](https://github.com/fw-codes) · [LinkedIn](https://www.linkedin.com/in/faariah-waseem)
+
+<div align="center">
+*Built to make product research a little less repetitive.* 💙
+</div>
